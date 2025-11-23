@@ -1,37 +1,3 @@
-// import React from 'react';
-
-// export default function Contact(){
-//   return (
-//     <section id='contact' className='py-20 bg-gray-50 dark:bg-gray-800'>
-//       <div className='max-w-6xl mx-auto px-4'>
-//         <div className='text-center mb-8' data-aos='fade-up'>
-//           <h2 className='text-4xl font-bold'>Contact Me</h2>
-//         </div>
-//         <div className='grid md:grid-cols-2 gap-8'>
-//           <form className='bg-white dark:bg-gray-900 p-6 rounded shadow' data-aos='fade-up'>
-//             <input className='w-full p-3 border rounded mb-4' placeholder='Name' />
-//             <input className='w-full p-3 border rounded mb-4' placeholder='Email' />
-//             <input className='w-full p-3 border rounded mb-4' placeholder='Subject' />
-//             <textarea className='w-full p-3 border rounded mb-4' rows={6} placeholder='Message'></textarea>
-//             <button className='bg-orange-500 px-4 py-2 rounded text-white'>Send Message</button>
-//           </form>
-//           <div className='p-6 bg-none rounded shadow flex items-center' data-aos='fade-up'>
-//             <img src="images/me.png" alt="" className='' />
-//             {/* <div>
-//               <p className='mb-2'><strong>Address:</strong> Osun State, Nigeria</p>
-//               <p className='mb-2'><strong>Phone:</strong> +234 000 000 0000</p>
-//               <p className='mb-2'><strong>Email:</strong> danprog24@gmail.com</p>
-//             </div> */}
-//           </div>
-//         </div>
-//       </div>
-//     </section>
-//   );
-// }
-
-
-
-
 
 import React from "react";
 import { FaMapMarkerAlt, FaPhoneAlt, FaPaperPlane, FaGlobe } from "react-icons/fa";
