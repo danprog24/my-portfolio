@@ -27,7 +27,7 @@ export default function Contact() {
             <FaPhoneAlt className="text-4xl text-amber-400" />
           </div>
           <h3 className="uppercase font-semibold tracking-wide">Contact Number</h3>
-          <p className="text-gray-300">+234 000 000 0000</p>
+          <p className="text-gray-300">+234 708 953 5073</p>
         </div>
 
         {/* EMAIL ADDRESS */}
@@ -36,7 +36,7 @@ export default function Contact() {
             <FaPaperPlane className="text-4xl text-amber-400" />
           </div>
           <h3 className="uppercase font-semibold tracking-wide">Email Address</h3>
-          <p className="text-gray-300">yourname@example.com</p>
+          <p className="text-gray-300">tobason17@gmail.com</p>
         </div>
 
         {/* WEBSITE */}
@@ -45,7 +45,7 @@ export default function Contact() {
             <FaGlobe className="text-4xl text-amber-400" />
           </div>
           <h3 className="uppercase font-semibold tracking-wide">Website</h3>
-          <p className="text-gray-300">www.yourportfolio.com</p>
+          <p className="text-gray-300">github.com/danprog24</p>
         </div>
 
       </div>
